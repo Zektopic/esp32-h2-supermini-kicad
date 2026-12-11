@@ -83,3 +83,15 @@ The ESP32-H2 Supermini is a compact, low-power wireless module powered by the Es
 By including these refined instructions and explanations, you'll make it significantly easier for users to integrate the ESP32-H2 Supermini into their KiCad projects.
 
 
+
+## Security
+
+See [`SECURITY.md`](SECURITY.md) for supported versions and private vulnerability reporting. Do not open public issues for vulnerabilities.
+
+## Contributing
+
+Issues and pull requests are welcome. Keep changes focused, describe testing, and avoid committing generated/build artifacts or secrets.
+
+## License
+
+This project is licensed under the **MIT** license — see [`LICENSE`](LICENSE) where present, or the repository license metadata.
