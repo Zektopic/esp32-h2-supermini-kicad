@@ -18,5 +18,6 @@ You can expect an initial acknowledgement within 7 days. Confirmed issues will b
 
 ## Scope Notes
 
+- This repository distributes static KiCad library assets (`.kicad_sym`, `.kicad_mod`, `.step`) and documentation; it has no runtime software dependencies.
 - Never commit secrets (`.env`, API keys, certificates). If a secret was committed, rotate it immediately — removing it from history alone is not sufficient.
-- Dependencies are monitored via Dependabot; see `.github/dependabot.yml`.
+- Report suspected repository tampering, maliciously altered library/CAD assets, or critical electrical/pinout hazards that could damage hardware.
